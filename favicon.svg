@@ -1,4 +1,31 @@
-<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="32" height="32" fill="#0A0B0D"/>
-<path d="M26.6677 23.7149H8.38057V20.6496H5.33301V8.38159H26.6677V23.7149ZM8.38057 20.6496H23.6201V11.4482H8.38057V20.6496ZM16.0011 16.0021L13.8461 18.1705L11.6913 16.0021L13.8461 13.8337L16.0011 16.0021ZM22.0963 16.0008L19.9414 18.1691L17.7865 16.0008L19.9414 13.8324L22.0963 16.0008Z" fill="#32F08C"/>
+<svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(0 -4)">
+    <!-- 耳机头梁：在头和耳朵后面 -->
+    <path d="M5 33C5 16 59 16 59 33" stroke="#3A3A3A" stroke-width="4.6" stroke-linecap="round"/>
+    <!-- 耳朵：小而圆，从头后面探出来，压在头梁上面 -->
+    <path d="M20 23.5Q22 16.5 24.6 16.2Q27.2 16.5 28.4 21.5Z" fill="#FEE106" stroke="#C75901" stroke-width="2.2" stroke-linejoin="round"/>
+    <path d="M44 23.5Q42 16.5 39.4 16.2Q36.8 16.5 35.6 21.5Z" fill="#FEE106" stroke="#C75901" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- 头 -->
+    <ellipse cx="32" cy="38.5" rx="21.5" ry="15.5" fill="#FEE106" stroke="#C75901" stroke-width="2.4"/>
+    <!-- 耳罩：压在头两侧 -->
+    <rect x="2" y="27" width="8.5" height="16.5" rx="3.8" fill="#3A3A3A"/>
+    <rect x="53.5" y="27" width="8.5" height="16.5" rx="3.8" fill="#3A3A3A"/>
+    <rect x="4.1" y="29.6" width="2.8" height="11.3" rx="1.4" fill="#555555"/>
+    <rect x="57.1" y="29.6" width="2.8" height="11.3" rx="1.4" fill="#555555"/>
+    <!-- 眼睛：粉眼圈 + 眼白 + 瞳孔，两只几乎相碰 -->
+    <circle cx="24.4" cy="35.5" r="6.6" fill="#FFFFFF" stroke="#F67A80" stroke-width="1.8"/>
+    <circle cx="39.6" cy="35.5" r="6.6" fill="#FFFFFF" stroke="#F67A80" stroke-width="1.8"/>
+    <circle cx="25.3" cy="35.9" r="3.1" fill="#111111"/>
+    <circle cx="38.7" cy="35.9" r="3.1" fill="#111111"/>
+    <!-- 腮红 -->
+    <ellipse cx="15.5" cy="43" rx="3.6" ry="2.4" fill="#F9BF97"/>
+    <ellipse cx="48.5" cy="43" rx="3.6" ry="2.4" fill="#F9BF97"/>
+    <!-- 鼻子 -->
+    <path d="M30.1 41h3.8L32 43.4Z" fill="#C75901"/>
+    <!-- 嘴 -->
+    <path d="M28.3 45.2q1.7 2.3 3.7 0q2 2.3 3.7 0" stroke="#C75901" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- 胡须 -->
+    <path d="M11.5 37 6.5 35.6M11.5 41 6.5 42.4" stroke="#C75901" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M52.5 37 57.5 35.6M52.5 41 57.5 42.4" stroke="#C75901" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
 </svg>
